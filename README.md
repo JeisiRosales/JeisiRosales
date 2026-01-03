@@ -1,46 +1,51 @@
-### 👋 ¡Hola\! Soy Jeisi Rosales
+# 👋 Hi there, I'm Jeisi Rosales
 
-Contacto:
-    <ul>
-        <li><strong>Correo Electrónico:</strong> jeisirosales2003@gmail.com </li>
-        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jeisi-rosales">www.linkedin.com/in/jeisi-rosales</a> </li>
-        <li><strong>Ubicación:</strong> Venezuela </li>
-    </ul>
+**Computer Science Student | Software Developer Enthusiast**
 
-Soy un estudiante de Licenciatura en Informática en la Universidad de Oriente (UDO) en Venezuela, con una gran pasión por el desarrollo de software y el diseño de soluciones eficientes. Siempre dispuesto a aprender y colaborar en equipo.
+I am a Computer Science undergraduate at **Universidad de Oriente (UDO)** in Venezuela. I am passionate about software development, algorithm design, and creating efficient solutions. I am a proactive team player, always eager to learn new technologies and tackle logical challenges.
 
------
+---
 
-### 🚀 Mi Experiencia
+### 📬 Connect with Me
 
-Particiación en proyectos universitarios. Mis responsabilidades incluyen:
+* 📧 **Email:** [jeisirosales2003@gmail.com](mailto:jeisirosales2003@gmail.com)
+* 💼 **LinkedIn:** [linkedin.com/in/jeisi-rosales](https://www.linkedin.com/in/jeisi-rosales)
+* 📍 **Location:** Venezuela
 
-  - Diseño de estructuras de datos orientadas a objetos en **C++**.
-  - Gestión de bases de datos con **SQL Server** para operaciones CRUD.
-  - Desarrollo de aplicaciones de escritorio con **C\#** y Windows Forms para la resolución de problemas lógicos y de gestión de datos.
-  - Modelado de sistemas utilizando diagramas **UML** (Casos de Uso, Clases, Entidad-Relación).
+---
 
------
+### 🚀 Academic Experience & Projects
 
-### 💻 Tecnologías y Herramientas
+I have actively participated in university projects focusing on backend logic and system design. My key contributions include:
 
-Aquí están algunas de las tecnologías con las que he trabajado:
+* **Data Structures:** Designed and implemented Object-Oriented data structures using **C++**.
+* **Database Management:** Managed **SQL Server** databases, performing complex CRUD operations and data optimization.
+* **Desktop Development:** Developed desktop applications using **C#** and **Windows Forms** to solve logical problems and manage business data.
+* **System Modeling:** Modeled software architecture using **UML** standards (Use Case, Class, and Entity-Relationship diagrams).
 
-| Lenguajes de Programación | Bases de Datos | Control de Versiones y Otros |
-| :--- | :--- | :--- |
-|C++| SQL Server | Git|
-|C | | GitHub|
-|C# | | Power BI|
-|HTML - CSS - JS||SoapUI|
+---
 
+### 💻 Tech Stack
 
------
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | C++, C#, C, JavaScript, TypeScript |
+| **Backend & Frameworks** | Node.js, NestJS, .NET (Windows Forms) |
+| **Frontend** | HTML5, CSS3, JavaScript |
+| **Databases** | PostgreSQL, MySQL, Microsoft SQL Server, Supabase |
+| **Tools & DevOps** | Git, GitHub, Power BI, SoapUI, Postman |
 
-### 🌱 Siempre Aprendiendo
+---
 
-Me apasiona mantenerme actualizado con las nuevas tecnologías. He realizado cursos en:
+### 🌱 Education & Continuous Learning
 
-  - **Desarrollo Web, JavaScript (Introducción e Intermedio), C\# y C++** en Sololearn.
-  - **Aseguramiento de calidad de software**.
+**🎓 B.S. in Computer Science (In Progress)**
+*Universidad de Oriente (UDO), Venezuela*
 
-¡Gracias por visitar mi perfil\! Estoy abierto a nuevas oportunidades y colaboraciones.
+I am constantly updating my skills through self-study and certifications:
+* **Web Development & Scripting:** JavaScript (Intro & Intermediate), C#, and C++ (via *Sololearn*).
+* **QA Engineering:** Software Quality Assurance principles.
+
+---
+
+> 🌟 **Thanks for visiting my profile!** I am open to new opportunities, internships, and collaborations. Let's build something great together.
