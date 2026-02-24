@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Jeisi Rosales
+# Hi there, I'm Jeisi Rosales
 
 **Computer Science Student | Software Developer Enthusiast**
 
@@ -6,15 +6,15 @@ I am a Computer Science undergraduate at **Universidad de Oriente (UDO)** in Ven
 
 ---
 
-### 📬 Connect with Me
+### Connect with Me
 
-* 📧 **Email:** [jeisirosales2003@gmail.com](mailto:jeisirosales2003@gmail.com)
-* 💼 **LinkedIn:** [linkedin.com/in/jeisi-rosales](https://www.linkedin.com/in/jeisi-rosales)
-* 📍 **Location:** Venezuela
+*  **Email:** [jeisirosales2003@gmail.com](mailto:jeisirosales2003@gmail.com)
+*  **LinkedIn:** [linkedin.com/in/jeisi-rosales](https://www.linkedin.com/in/jeisi-rosales)
+*  **Location:** Venezuela
 
 ---
 
-### 🚀 Academic Experience & Projects
+###  Academic Experience & Projects
 
 I have actively participated in university projects focusing on backend logic and system design. My key contributions include:
 
@@ -25,7 +25,7 @@ I have actively participated in university projects focusing on backend logic an
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 
 | Category | Technologies & Tools |
 | :--- | :--- |
@@ -37,9 +37,9 @@ I have actively participated in university projects focusing on backend logic an
 
 ---
 
-### 🌱 Education & Continuous Learning
+### Education & Continuous Learning
 
-**🎓 B.S. in Computer Science (In Progress)**
+** B.S. in Computer Science (In Progress)**
 *Universidad de Oriente (UDO), Venezuela*
 
 I am constantly updating my skills through self-study and certifications:
@@ -48,4 +48,4 @@ I am constantly updating my skills through self-study and certifications:
 
 ---
 
-> 🌟 **Thanks for visiting my profile!** I am open to new opportunities, internships, and collaborations. Let's build something great together.
+>  **Thanks for visiting my profile!** I am open to new opportunities, internships, and collaborations. Let's build something great together.
