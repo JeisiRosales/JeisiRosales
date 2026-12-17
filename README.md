@@ -82,10 +82,19 @@ Desarrollador **Full Stack** enfocado en construir soluciones tecnológicas inte
 ### Estadísticas de GitHub
 
 <div align="center">
-  <a href="https://github.com/JeisiRosales">
-    <img height="180" align="center" src="https://github-readme-stats.vercel.app/api?username=JeisiRosales&show_icons=true&locale=es&include_all_commits=true&bg_color=1F1C18&title_color=E8D5B7&text_color=D4C5B0&icon_color=D97724&ring_color=D97724&border_color=5C614C" alt="Estadísticas de GitHub de Jeisi Rosales" />
-  </a>
-  <a href="https://github.com/JeisiRosales">
-    <img height="180" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeisiRosales&layout=compact&locale=es&langs_count=8&size_weight=0.5&count_weight=0.5&bg_color=1F1C18&title_color=E8D5B7&text_color=D4C5B0&border_color=5C614C" alt="Lenguajes más usados por Jeisi Rosales" />
-  </a>
+  <p>
+    <a href="https://github.com/JeisiRosales">
+      <img height="180" src="https://github-readme-stats.vercel.app/api?username=JeisiRosales&show_icons=true&locale=es&include_all_commits=true&bg_color=1F1C18&title_color=E8D5B7&text_color=D4C5B0&icon_color=D97724&ring_color=D97724&border_color=5C614C" alt="Estadísticas de GitHub de Jeisi Rosales" />
+    </a>
+  </p>
+  <p>
+    <a href="https://github.com/JeisiRosales">
+      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeisiRosales&layout=compact&locale=es&langs_count=8&size_weight=0.5&count_weight=0.5&bg_color=1F1C18&title_color=E8D5B7&text_color=D4C5B0&border_color=5C614C" alt="Lenguajes más usados por Jeisi Rosales" />
+    </a>
+  </p>
+  <p>
+    <a href="https://git.io/streak-stats">
+      <img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=JeisiRosales&theme=moltack&border_radius=0&locale=es" alt="GitHub Streak" />
+    </a>
+  </p>
 </div>
