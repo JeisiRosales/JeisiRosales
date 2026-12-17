@@ -29,7 +29,7 @@ Desarrollador **Full Stack** enfocado en construir soluciones tecnológicas inte
 
 ---
 
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
 #### Backend y Datos
 <p align="left">
